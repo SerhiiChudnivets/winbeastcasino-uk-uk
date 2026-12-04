@@ -92,14 +92,14 @@
   "home_name": "WinBeast Casino",
   "subdomains": null,
   "accent_color": "#e8e8e8",
-  "main_background": "#0D0C0C",
-  "secondary_background": "#1B1716",
-  "button_background": "#7A4E2A",
-  "button_text_color": "#F5E5AE",
+  "main_background": "#090319",
+  "secondary_background": "#161126",
+  "button_background": "#8053F6",
+  "button_text_color": "#FFFFFF",
   "text_color": "#FFFFFF",
-  "color_highlight_text": "#EBCC75",
-  "color_main_btn_text": "#FFFFFF",
-  "cta_background": "#8DB502",
+  "color_highlight_text": "#50F299",
+  "color_main_btn_text": "#090319",
+  "cta_background": "#50F299",
   "logo": {
     "url": "/uploads/winbeast-logo_N-N-N-N-N.webp"
   },
@@ -292,8 +292,8 @@
     }
   ],
   "url": "winbeastcasino-uk.uk",
-  "_generated_at": "2026-12-04T17:04:24.557Z",
+  "_generated_at": "2026-12-04T17:18:04.220Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-04T17:04:25.241Z",
-  "_deploy_trigger": "l5mgb"
+  "_last_deploy": "2026-12-04T17:18:04.994Z",
+  "_deploy_trigger": "2myovt"
 }
