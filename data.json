@@ -1,10 +1,10 @@
 {
   "name": "winbeastcasino-uk.uk",
   "site_name": "WinBeast Casino UK – £5,000 + 500 Free Spins + Freebet",
-  "html_head": "<link rel=\"canonical\" href=\"https://winbeastcasino-uk.uk/\">",
+  "html_head": "<meta name=\"google-site-verification\" content=\"rAlx10uYzv8hKDZBcNCbrUseBvMe6bTCsWSk0CgBwN8\" />\n<link rel=\"canonical\" href=\"https://winbeastcasino-uk.uk/\">",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": true,
@@ -292,8 +292,8 @@
     }
   ],
   "url": "winbeastcasino-uk.uk",
-  "_generated_at": "2026-12-06T22:44:14.660Z",
+  "_generated_at": "2026-12-06T22:45:20.747Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-06T22:44:15.285Z",
-  "_deploy_trigger": "phue6p"
+  "_last_deploy": "2026-12-06T22:45:21.389Z",
+  "_deploy_trigger": "n5gcfm"
 }
